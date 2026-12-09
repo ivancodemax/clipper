@@ -1,0 +1,10 @@
+# Code only. Footage, proxies, renders, transcripts, plans and CapCut backups stay local.
+*
+!*/
+!.gitignore
+!README.md
+!app.html
+!server.py
+!Start Serbina Clipper.bat
+!tools/*.py
+__pycache__/
